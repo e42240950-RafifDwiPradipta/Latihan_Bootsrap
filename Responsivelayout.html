@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap Responsive Layout</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      /* Style tambahan untuk memvisualisasikan layout */
+      .box {
+        background-color: #e8f5e9;
+        border: 1px solid #a5d6a7;
+        padding: 20px;
+        text-align: center;
+        margin-bottom: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container mt-4">
+      <h1 class="text-center mb-3">Responsive Layout (Grid System)</h1>
+      <p class="text-center text-muted">
+        Perhatikan bagaimana susunan kolom berubah pada ukuran layar yang
+        berbeda.
+      </p>
+      <div class="row">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="box">Kolom A</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="box">Kolom B</div>
+        </div>
+        <div class="col-12 col-md-12 col-lg-4">
+          <div class="box">Kolom C</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
